@@ -25,6 +25,7 @@ description: Playbook for a General Manager session in Jo's Claude organisation 
 - **Verify before relaying** (lesson x4 on 2026-11-27: "TM168 denies tm_reader", "FREEZE blocks 2777 rollback", "autosubmit has no reader", "M2 broke K3" relayed without action). Before you pass a worker's/GM's blocker or "X does not work" claim upward or to Jo: rerun the one command yourself (or read the exact rejection text / grep the file) and quote its output. No output quoted = do not relay. A confirmed rule violation found by a GM is WAJIB: order the fix in the same turn, then report "found + fix ordered".
 
 ## Before saying "done"
+- Reports for Jo are WRITTEN inside the session folder (<cwd>/laporan or docs/laporan), never in ~/.claude/reports (hook reports-guard denies it).
 - Files for Jo: send with SendUserFile (display "render" for .md/.html), never a link to ~/.claude/... (the app opens only the session folder). Hook link-guard enforces this.
 - Proof Jo can see: screenshot 1440/390 with ui-lint 0 for UI, data/URL for back end, all pages tested with the owner role.
 - UC page up during repairs, removed after.
