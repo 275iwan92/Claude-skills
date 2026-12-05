@@ -38,6 +38,9 @@ Details of building and releasing: skill `aether-component`.
 
 Pascal note: `override` is Object Pascal/Delphi; Turbo Pascal 5.5-7.0 redeclares the method as `virtual` and names constructor/destructor Init/Done (Delphi: Create/Destroy).
 
+## Supporting information
+Read `oop-vs-ui.md` (this folder) when designing a component or deciding between inheritance, options and composition: OOP Pascal vs Bootstrap / DevLib2, and the design principles.
+
 ## Rules
 - The ancestor never knows its descendants: components never depend on apps.
 - A general defect or need is fixed in the ancestor (back to Astra). An app-specific need is an override in the descendant.
